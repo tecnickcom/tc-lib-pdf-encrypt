@@ -3,7 +3,6 @@
 /**
  * AESnopadTest.php
  *
- * @since     2011-05-23
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use Com\Tecnick\Pdf\Encrypt\Type\AESnopad;
 /**
  * AESnopad encryption Test
  *
- * @since     2011-05-23
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>

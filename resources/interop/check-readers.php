@@ -12,7 +12,6 @@ declare(strict_types=1);
  *
  * Usage: php resources/interop/check-readers.php
  *
- * @since     2026-08-26
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>

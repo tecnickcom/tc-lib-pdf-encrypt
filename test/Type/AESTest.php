@@ -3,7 +3,6 @@
 /**
  * AESTest.php
  *
- * @since     2011-05-23
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>
@@ -19,7 +18,6 @@ namespace Test;
 /**
  * AES encryption Test
  *
- * @since     2011-05-23
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>

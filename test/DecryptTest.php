@@ -3,7 +3,6 @@
 /**
  * DecryptTest.php
  *
- * @since     2026-04-30
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>
@@ -22,7 +21,6 @@ use Com\Tecnick\Pdf\Encrypt\Encrypt;
 /**
  * Decrypt Test
  *
- * @since     2026-04-30
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>

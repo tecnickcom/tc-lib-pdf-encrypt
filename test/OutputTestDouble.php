@@ -3,7 +3,6 @@
 /**
  * OutputTestDouble.php
  *
- * @since     2026-04-19
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>
@@ -19,7 +18,6 @@ namespace Test;
 /**
  * An Output that exposes the protected setMissingValues() method.
  *
- * @since     2026-04-19
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>

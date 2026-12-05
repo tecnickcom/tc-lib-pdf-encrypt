@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * Algorithm2BProbe.php
  *
- * @since     2026-08-27
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>
@@ -22,7 +21,6 @@ namespace Test;
  * An Encrypt that exposes the Algorithm 2.B hash, so that a known-answer vector
  * can use a chosen salt.
  *
- * @since     2026-08-27
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>

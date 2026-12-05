@@ -3,7 +3,6 @@
 /**
  * DeterministicEncrypt.php
  *
- * @since     2026-08-26
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>
@@ -22,7 +21,6 @@ namespace Test;
  * Every random value in Compute goes through randomSeed(), so overriding it pins
  * the file key, the R5/R6 salts and the trailing Perms bytes.
  *
- * @since     2026-08-26
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>

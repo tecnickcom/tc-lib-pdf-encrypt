@@ -3,7 +3,6 @@
 /**
  * InteropTest.php
  *
- * @since     2026-08-26
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>
@@ -30,7 +29,6 @@ use PHPUnit\Framework\Attributes\DataProvider;
  *   qpdf --allow-weak-crypto --encrypt --user-password=userpass \
  *        --owner-password=ownerpass --bits=N [--use-aes=y|n] -- in.pdf out.pdf
  *
- * @since     2026-08-26
  * @category  Library
  * @package   PdfEncrypt
  * @author    Nicola Asuni <info@tecnick.com>
