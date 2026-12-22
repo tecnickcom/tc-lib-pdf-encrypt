@@ -30,7 +30,7 @@ class EncryptTest extends TestUtil
     /**
      * Recipient certificate used by the public-key tests.
      */
-    private const CERT = __DIR__ . '/data/cert.pem';
+    private const string CERT = __DIR__ . '/data/cert.pem';
 
     public function testEncryptException(): void
     {

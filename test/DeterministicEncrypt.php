@@ -40,6 +40,7 @@ class DeterministicEncrypt extends \Com\Tecnick\Pdf\Encrypt\Encrypt
      *
      * SHA-512 yields Seed::SEEDLEN bytes.
      */
+    #[\Override]
     protected function randomSeed(): string
     {
         ++$this->counter;

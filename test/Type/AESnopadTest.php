@@ -32,12 +32,12 @@ class AESnopadTest extends TestUtil
     /**
      * 32-byte key for the aes-256-cbc variant.
      */
-    private const KEY256 = '0123456789abcdef0123456789abcdef';
+    private const string KEY256 = '0123456789abcdef0123456789abcdef';
 
     /**
      * 16-byte key for the aes-128-cbc variant.
      */
-    private const KEY128 = '0123456789abcdef';
+    private const string KEY128 = '0123456789abcdef';
 
     protected function getTestObject(): AESnopad
     {

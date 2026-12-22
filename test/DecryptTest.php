@@ -36,12 +36,12 @@ class DecryptTest extends TestUtil
      * Both fixtures are self-signed and hold the private key. They were made with:
      *   openssl req -x509 -nodes -days 3650 -newkey rsa:3072 -keyout cert.pem -out cert.pem
      */
-    private const CERT = __DIR__ . '/data/cert.pem';
+    private const string CERT = __DIR__ . '/data/cert.pem';
 
     /**
      * A second, unrelated certificate, which cert.pem cannot open.
      */
-    private const CERT2 = __DIR__ . '/data/cert2.pem';
+    private const string CERT2 = __DIR__ . '/data/cert2.pem';
 
     /**
      * Construct a Decrypt from a deliberately malformed dictionary.

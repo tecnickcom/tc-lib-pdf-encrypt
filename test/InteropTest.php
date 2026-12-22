@@ -41,33 +41,33 @@ class InteropTest extends TestUtil
     /**
      * Trailer /ID of every qpdf fixture below.
      */
-    private const FIXTURE_ID = '318f999d60e15308c50d3e3589aee092';
+    private const string FIXTURE_ID = '318f999d60e15308c50d3e3589aee092';
 
     /**
      * O entry shared by the R3 and R4 fixtures (same passwords, same algorithm).
      */
-    private const FIXTURE_O_128 = '68e5704ac779a5f0cd89704406587a52f25bf61cadc56a0f8db6c4db0052534d';
+    private const string FIXTURE_O_128 = '68e5704ac779a5f0cd89704406587a52f25bf61cadc56a0f8db6c4db0052534d';
 
     /**
      * U entry shared by the R3 and R4 fixtures.
      */
-    private const FIXTURE_U_128 = '1add61d559329553a4d2b06b463d8e2a0122456a91bae5134273a6db134c87c4';
+    private const string FIXTURE_U_128 = '1add61d559329553a4d2b06b463d8e2a0122456a91bae5134273a6db134c87c4';
 
     /**
      * File key for the R3 and R4 fixtures, computed from ISO 32000-1 Algorithm 2
      * independently of this library.
      */
-    private const FIXTURE_KEY_128 = '38802ceb75dfaa946a6f442a3b48794d';
+    private const string FIXTURE_KEY_128 = '38802ceb75dfaa946a6f442a3b48794d';
 
-    private const FIXTURE_O_R6 = '65fcf4e224cec6c61be82a2cadbb5465b5ba29bc84c88ead81cc5b9d0427cd5e06a13d1b97213d05f98c7c50ee85c393';
+    private const string FIXTURE_O_R6 = '65fcf4e224cec6c61be82a2cadbb5465b5ba29bc84c88ead81cc5b9d0427cd5e06a13d1b97213d05f98c7c50ee85c393';
 
-    private const FIXTURE_U_R6 = 'cba5458dc876d249172916e1f1543ca02727e327b961b2a9b71357961bec1abc97aca669e41d4c6e805912ff4f369a6b';
+    private const string FIXTURE_U_R6 = 'cba5458dc876d249172916e1f1543ca02727e327b961b2a9b71357961bec1abc97aca669e41d4c6e805912ff4f369a6b';
 
-    private const FIXTURE_OE_R6 = '86822375e5e133e77ec94e2a3b544ebc6aba33fa3e095275ce821e42afebdc7a';
+    private const string FIXTURE_OE_R6 = '86822375e5e133e77ec94e2a3b544ebc6aba33fa3e095275ce821e42afebdc7a';
 
-    private const FIXTURE_UE_R6 = 'fa56e7d5c29a93951644630d914fac097039e3e9418504710693290ddc5cb252';
+    private const string FIXTURE_UE_R6 = 'fa56e7d5c29a93951644630d914fac097039e3e9418504710693290ddc5cb252';
 
-    private const FIXTURE_PERMS_R6 = 'a45e3357757152f242992e4ada7e939c';
+    private const string FIXTURE_PERMS_R6 = 'a45e3357757152f242992e4ada7e939c';
 
     /**
      * Build a Decrypt instance from hexadecimal dictionary fields.
@@ -329,7 +329,7 @@ class InteropTest extends TestUtil
     /**
      * Padding string from ISO 32000-1 Table 21.
      */
-    private const REFPAD =
+    private const string REFPAD =
         "\x28\xBF\x4E\x5E\x4E\x75\x8A\x41\x64\x00\x4E\x56\xFF\xFA\x01\x08"
             . "\x2E\x2E\x00\xB6\xD0\x68\x3E\x80\x2F\x0C\xA9\xFE\x64\x53\x69\x7A";
 
